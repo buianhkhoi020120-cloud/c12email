@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Context path="/c12email">
+    <Resource name="jdbc/murach" auth="Container"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://aws-1-ap-southeast-1.pooler.supabase.com:5432/postgres?sslmode=require"
+              username="postgres.jyitxxoiaygvxhffdlcn" password="@Supabase0987!"
+              maxActive="100" maxIdle="30" maxWait="10000"
+              logAbandoned="true" removeAbandoned="true"
+              removeAbandonedTimeout="60" type="javax.sql.DataSource" />
+</Context>
