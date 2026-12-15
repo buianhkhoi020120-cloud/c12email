@@ -18,7 +18,7 @@ public class User implements Serializable {
     @Column(name = "first_name")
     private String firstName;
     public User(){}
-    public User(String email, String lastName, String firstName) {
+    public User(String email, String firstName, String lastName) {
         this.email = email;
         this.lastName = lastName;
         this.firstName = firstName;
